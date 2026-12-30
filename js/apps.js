@@ -13,7 +13,7 @@ export const APPS = [
   {
     id: 'hakogazou',
     name: 'hakogazou',
-    url: 'https://kaigemap.github.io/hakogazou/',
+    url: 'https://hakogazou.pages.dev/',
     repo: 'https://github.com/kaigemap/hakogazou',
     pc: 'video',
     phone: 'video',
@@ -34,7 +34,7 @@ export const APPS = [
   {
     id: 'zatsucard',
     name: 'zatsucard',
-    url: 'https://kaigemap.github.io/zatsucard/',
+    url: 'https://zatsucard.pages.dev/',
     repo: 'https://github.com/kaigemap/zatsucard',
     pc: 'video',
     phone: 'video',
@@ -76,7 +76,7 @@ export const APPS = [
   {
     id: 'udocards',
     name: 'udocards',
-    url: 'https://kaigemap.github.io/udocards/',
+    url: 'https://udocards.pages.dev/',
     repo: 'https://github.com/kaigemap/udocards',
     pc: 'video',
     phone: 'video',
@@ -97,7 +97,7 @@ export const APPS = [
   {
     id: 'GameMarket-Blog-HTML-Utility',
     name: 'Auto Max Width',
-    url: 'https://kaigemap.github.io/GameMarket-Blog-HTML-Utility/',
+    url: 'https://gamemarket-blog-html-utility.pages.dev/',
     repo: 'https://github.com/kaigemap/GameMarket-Blog-HTML-Utility',
     pc: 'video',
     phone: 'video',
@@ -118,7 +118,7 @@ export const APPS = [
   {
     id: 'BrowserSenkou',
     name: 'BrowserSenkou',
-    url: 'https://kaigemap.github.io/BrowserSenkou/',
+    url: 'https://browsersenkou.pages.dev/',
     repo: 'https://github.com/kaigemap/BrowserSenkou',
     pc: 'still',
     phone: 'still',

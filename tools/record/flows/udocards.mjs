@@ -1,5 +1,5 @@
 import { CARDS, fx } from './_fx.mjs'
-export const url = 'https://kaigemap.github.io/udocards/'
+export const url = 'https://udocards.pages.dev/'
 // start with the deck already made (twelve faces, a back, a name), then look through it
 export const prepare = async (s) => {
   await s.files('#inputFront', CARDS)
