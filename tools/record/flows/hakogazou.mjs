@@ -1,5 +1,5 @@
 import { BOX } from './_fx.mjs'
-export const url = 'https://kaigemap.github.io/hakogazou/'
+export const url = 'https://hakogazou.pages.dev/'
 // start with the box already built, then lay it down and stand it up again
 export const prepare = async (s) => {
   await s.files('#bulk-upload', BOX)

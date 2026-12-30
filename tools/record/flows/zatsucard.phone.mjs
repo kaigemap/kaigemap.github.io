@@ -1,5 +1,5 @@
 import { fx, setValue } from './_fx.mjs'
-export const url = 'https://kaigemap.github.io/zatsucard/'
+export const url = 'https://zatsucard.pages.dev/'
 export const prepare = async (s) => {
   await s.files('#csvInput', [fx('cards.csv')])
   await s.sleep(1200)

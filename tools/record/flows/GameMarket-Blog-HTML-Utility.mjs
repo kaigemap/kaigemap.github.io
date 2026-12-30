@@ -1,5 +1,5 @@
 import { BLOG, fx } from './_fx.mjs'
-export const url = 'https://kaigemap.github.io/GameMarket-Blog-HTML-Utility/'
+export const url = 'https://gamemarket-blog-html-utility.pages.dev/'
 export const prepare = async (s) => {
   await s.intercept({ 'https://example.com/soramoyo-box.png': fx('soramoyo-box.png'), 'https://example.com/soramoyo-cards.png': fx('soramoyo-cards.png') })
   await s.eval(`(() => { const t = document.querySelector('#htmlInput'); t.value = ${JSON.stringify(BLOG)}; document.querySelector('button').click(); document.activeElement?.blur() })()`)
