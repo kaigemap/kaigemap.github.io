@@ -1,4 +1,4 @@
-export const url = 'https://kaigemap.github.io/discord-streamkit-layer/'
+export const url = 'https://discordpyoko.pages.dev/'
 export const prepare = (s) => s.eval(`document.querySelectorAll('.theme-card').forEach((e, i) => { e.dataset.rec = 'theme' + i })`)
 // cycle through the presets and come back to the first one
 export default async (s) => {
