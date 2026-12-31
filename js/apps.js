@@ -55,7 +55,7 @@ export const APPS = [
   {
     id: 'discord-streamkit-layer',
     name: 'DiscordPyoko',
-    url: 'https://kaigemap.github.io/discord-streamkit-layer/',
+    url: 'https://discordpyoko.pages.dev/',
     repo: 'https://github.com/kaigemap/discord-streamkit-layer',
     pc: 'video',
     phone: 'missing',
